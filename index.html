@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — Keep One</title>
+  <style>
+    :root { --bg: #f2f2f7; --card: #ffffff; --text: #111111; --muted: #6e6e73; --accent: #007aff; }
+    @media (prefers-color-scheme: dark) {
+      :root { --bg: #000000; --card: #1c1c1e; --text: #ffffff; --muted: #a1a1a6; --accent: #0a84ff; }
+    }
+    body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: var(--bg); color: var(--text); line-height: 1.6; }
+    .wrap { max-width: 720px; margin: 0 auto; padding: 36px 20px 64px; }
+    .card { background: var(--card); border-radius: 18px; padding: 28px; box-shadow: 0 2px 12px rgba(0,0,0,0.06); }
+    h1 { margin: 0 0 6px; font-size: 2rem; letter-spacing: -0.02em; }
+    h2 { margin: 24px 0 8px; font-size: 1.15rem; }
+    .sub { color: var(--muted); font-size: 0.9rem; margin-bottom: 20px; }
+    .pill { display: inline-block; background: rgba(52,199,89,0.16); color: #248a3d; font-weight: 600; font-size: 0.8rem; padding: 4px 10px; border-radius: 999px; margin-bottom: 12px; }
+    ul { padding-left: 20px; }
+    li { margin-bottom: 6px; }
+    code { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 0.86em; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="card">
+      <div class="pill">100% On-Device · Zero Uploads</div>
+      <h1>Privacy Policy</h1>
+      <p class="sub">Keep One for Android · Last updated December 29, 2026</p>
+
+      <h2>1. Zero Data Collection</h2>
+      <p>Keep One does not collect, store, transmit, or share any personal data, photos, videos, metadata, or usage analytics.</p>
+      <ul>
+        <li><strong>No Internet Permission:</strong> The app does not even request the <code>INTERNET</code> permission.</li>
+        <li><strong>No Cloud Uploads:</strong> All hashing, burst matching, face-aware sharpness scoring, and duplicate video checks run locally on your device.</li>
+        <li><strong>No Ads or Trackers:</strong> No advertising SDKs, analytics, crash reporters, or accounts.</li>
+      </ul>
+
+      <h2>2. Permissions Used</h2>
+      <p>Media permissions (<code>READ_MEDIA_IMAGES</code>, <code>READ_MEDIA_VIDEO</code>, <code>READ_MEDIA_VISUAL_USER_SELECTED</code>, or <code>READ_EXTERNAL_STORAGE</code> on Android 12 and below) are used exclusively on-device to browse albums, detect duplicates/bursts/blurry shots, and move files you explicitly approve to Android's recoverable Trash.</p>
+
+      <h2>3. Local Storage Only</h2>
+      <p>Small JSON files are saved inside app-private storage (with <code>android:allowBackup="false"</code>) for the scan cache, saved album review sessions, your protected photo safe-list, and SHA-256 recovery manifests. You can clear the cache in <strong>Scan Tuning</strong> or remove everything by uninstalling the app.</p>
+
+      <h2>4. Safe, Recoverable Trash</h2>
+      <p>Keep One never permanently auto-deletes files. Confirmed items are moved to Android's system Trash, where they remain recoverable for 30 days.</p>
+
+      <h2>5. Contact</h2>
+      <p>For questions about this policy, please use the contact email on the Google Play Store listing or open an issue on the project repository.</p>
+    </div>
+  </div>
+</body>
+</html>
